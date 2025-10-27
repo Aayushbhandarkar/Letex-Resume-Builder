@@ -1,0 +1,107 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{fontawesome5}
+
+% Colors
+\definecolor{primary}{RGB}{41, 128, 185}
+\definecolor{secondary}{RGB}{52, 73, 94}
+
+% Section formatting
+\newcommand{\sectionheading}[1]{
+    \vspace{0.5em}
+    \textcolor{primary}{\large \textbf{#1}}
+    \vspace{0.3em}
+    \hrule
+    \vspace{0.5em}
+}
+
+% Work experience entry
+\newcommand{\workexperience}[4]{
+    \textbf{#1} \hfill \textit{#3} \\
+    \textit{#2} \hfill \\
+    #4
+    \vspace{0.5em}
+}
+
+% Education entry
+\newcommand{\education}[3]{
+    \textbf{#1} \hfill \textit{#3} \\
+    \textit{#2}
+    \vspace{0.5em}
+}
+
+% Project entry
+\newcommand{\project}[3]{
+    \textbf{#1} \\
+    \ifx#2\empty
+    \else
+        \faExternalLinkAlt\ \href{#2}{Live Demo} 
+    \fi
+    \ifx#3\empty
+    \else
+        \quad \faGithub\ \href{#3}{GitHub}
+    \fi
+    \vspace{0.5em}
+}
+
+% Skill entry
+\newcommand{\skill}[1]{
+    \textbf{#1}
+}
+
+% Certification entry
+\newcommand{\certification}[1]{
+    \faCertificate\ #1 \\
+}
+
+\begin{document}
+
+% Header Section
+\begin{center}
+    \Huge \textbf{%NAME%} \\
+    \vspace{0.5em}
+    \normalsize
+    \ifx%EMAIL%\empty
+    \else
+        \faEnvelope\ \href{mailto:%EMAIL%}{%EMAIL%} \quad
+    \fi
+    \ifx%PHONE%\empty
+    \else
+        \faPhone\ %PHONE% \quad
+    \fi
+    \ifx%ADDRESS%\empty
+    \else
+        \faMapMarker\ %ADDRESS% \quad
+    \fi
+    \\
+    \vspace{0.5em}
+    \ifx%GITHUB%\empty
+    \else
+        \faGithub\ \href{%GITHUB%}{GitHub} \quad
+    \fi
+    \ifx%LINKEDIN%\empty
+    \else
+        \faLinkedin\ \href{%LINKEDIN%}{LinkedIn} \quad
+    \fi
+    \ifx%PORTFOLIO%\empty
+    \else
+        \faGlobe\ \href{%PORTFOLIO%}{Portfolio}
+    \fi
+\end{center}
+
+\vspace{1em}
+
+%WORK_EXPERIENCE%
+
+%EDUCATION%
+
+%PROJECTS%
+
+%SKILLS%
+
+%CERTIFICATIONS%
+
+\end{document}

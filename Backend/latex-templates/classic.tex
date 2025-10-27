@@ -1,0 +1,38 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xcolor}
+
+% Classic styling
+\definecolor{accent}{RGB}{0, 0, 0}
+
+\begin{document}
+
+% Header
+\begin{center}
+    {\Huge \textbf{%NAME%}} \\
+    \vspace{0.3em}
+    \small
+    \ifx%EMAIL%\empty\else\textbf{Email:} %EMAIL% \quad\fi
+    \ifx%PHONE%\empty\else\textbf{Phone:} %PHONE% \quad\fi
+    \ifx%ADDRESS%\empty\else\textbf{Address:} %ADDRESS%\fi
+    \\
+    \ifx%GITHUB%\empty\else\textbf{GitHub:} \href{%GITHUB%}{%GITHUB%} \quad\fi
+    \ifx%LINKEDIN%\empty\else\textbf{LinkedIn:} \href{%LINKEDIN%}{%LINKEDIN%} \quad\fi
+    \ifx%PORTFOLIO%\empty\else\textbf{Portfolio:} \href{%PORTFOLIO%}{%PORTFOLIO%}\fi
+\end{center}
+
+\vspace{1em}
+
+%WORK_EXPERIENCE%
+
+%EDUCATION%
+
+%PROJECTS%
+
+%SKILLS%
+
+%CERTIFICATIONS%
+
+\end{document}
